@@ -1957,6 +1957,9 @@ By default the idle solenoid is switched off whenever the engine is not turning,
 ### canSnifferIncludeBus
 Include CAN bus in trace using Elmue SLCAN prefixes (CAN1: none, CAN2: &, CAN3: $). Disable for standard SLCAN clients such as SavvyCAN or slcand. Reconnect the sniffer after changing this setting.
 
+### useCustomSdLoggingProfile
+
+
 ### gearDetectionUseOutputShaftSpeed
 Driveshaft reference for gear detection. Main Vehicle Speed uses wheel revolutions/km and final drive ratio. Output Shaft Speed reads shaft RPM directly and requires an OSS provider.
 
@@ -2282,13 +2285,13 @@ Add an AFR offset according to continuous time in the Engine State Machine WOT s
 VVT Advanced Mode: master enable. Replaces the fixed PID offset (Hold Duty) with an oil-pressure-based base duty curve, and the fixed PID P factor with a distance-from-target P factor curve.
 
 ### vvtIntake_iTermMin
-Intake VVT integral minimum. Both integral limits zero restore defaults of -1000 and 1000.
+Intake VVT integral minimum. Applies in both basic and advanced modes.
 
 ### vvtIntake_iTermMax
 Intake VVT integral maximum. Applies in both basic and advanced modes.
 
 ### vvtExhaust_iTermMin
-Exhaust VVT integral minimum. Both integral limits zero restore defaults of -1000 and 1000.
+Exhaust VVT integral minimum. Applies in both basic and advanced modes.
 
 ### vvtExhaust_iTermMax
 Exhaust VVT integral maximum. Applies in both basic and advanced modes.
@@ -2465,5 +2468,8 @@ Release relief at or below target plus this value. Set below the engagement thre
 
 
 ### wizardVeTable
+
+
+### sdLoggingSchemaId
 
 
